@@ -1,5 +1,7 @@
 # Ohnebohr – Startprodukte
 
+> **Überholt (3. Dezember 2026):** Ohnebohr druckt alle Produkte selbst, Dropshipping ist vorerst verworfen. Das aktuelle Sortiment steht in `docs/sortiment-3d-druck.md`. Dieses Dokument bleibt als Begründung der Entscheidung erhalten.
+
 Stand: 3. Dezember 2026 · Grundlage: `docs/nische.md` (Woche 1 des Test-Plans) und `.agents/product-marketing.md`
 
 > **Wichtig:** Die Preise unten sind **Schätzungen**, um die Rechnung zu zeigen. Ich habe keine Lieferantenkataloge oder Marktpreise abgerufen. Bevor du ein Produkt listest, trägst du die echten Einkaufs- und Versandpreise deines Lieferanten ein und rechnest neu (Rechenweg in Abschnitt 4).

@@ -1,5 +1,7 @@
 # Ohnebohr: Plan für die ersten Videos und Pins
 
+> **Anpassung (3. Dezember 2026):** Ohnebohr druckt seine Produkte jetzt selbst (`docs/sortiment-3d-druck.md`). Woche 1 (V1–V5) bleibt unverändert. In V6–V12 ersetzen die gedruckten Produkte die früheren Dropshipping-Teile: Statt Auspacken zeigst du Entwurf, Druck im Zeitraffer und Einbau. Neue Video-Ideen dafür stehen in Abschnitt 7 am Ende.
+
 Stand: 3. Dezember 2026 · Grundlage: Skill `social` (Kurzvideo-Formate, Hooks, Aufwärmen eines neuen Accounts, Takt), `.agents/product-marketing.md`, `docs/startprodukte.md`
 
 **Ziel der ersten 3 Wochen:** herausfinden, welches Videoformat für Ohnebohr Reichweite und Speicherungen bringt. Das passiert, **bevor** der Shop online ist (Test-Plan in `docs/nische.md`, Woche 2–4). Gemessen wird in Speicherungen, Kommentaren und Folgern, noch nicht in Verkäufen.
@@ -145,3 +147,18 @@ Videos am besten zuerst zu verschiedenen Uhrzeiten posten (z. B. 12 Uhr und 19 U
 - **Signal zum Umsteuern:** Bleiben nach etwa 25–30 Beiträgen fast alle Videos bei ein paar hundert Aufrufen und kaum Speicherungen, dann laut Test-Plan Nische B prüfen oder das Format grundlegend ändern.
 
 Erste Erkenntnisse gehören als Zeile unter „Learnings“ in `.agents/product-marketing.md`, damit spätere Texte darauf aufbauen.
+
+---
+
+## 7. Neue Videos für den 3D-Druck
+
+| # | Thema | Hook (Bild / gesprochen / Text) | Ablauf | Produkt |
+|---|---|---|---|---|
+| D1 | Ich drucke mir meine Schublade ordentlich | Chaotische Schublade, dann der Drucker / „Diese Schublade bekommt heute Einsätze, die genau passen.“ / *Nach Maß gedruckt* | Maße nehmen, Entwurf am Rechner, Zeitraffer vom Druck, Einsetzen, Ergebnis | K1 |
+| D2 | Hält ein gedruckter Türhaken 5 kg? | Haken an der Tür, Gewichte daneben / „Ich hänge so lange Gewicht dran, bis er bricht.“ / *Belastungstest* | Gewicht schrittweise erhöhen, ehrlich zeigen, wann er nachgibt. Daraus die Angabe für die Produktseite ableiten. | F1 |
+| D3 | Ein Haken, drei Türstärken | Drei Haken nebeneinander / „Deine Tür ist dicker als meine? Dann drucke ich ihn dicker.“ / *Passend für deine Tür* | Türstärke messen, im Programm anpassen, drucken, passt | F1, B1 |
+| D4 | Vom Kommentar zum Produkt | Kommentar einblenden / „Ihr wolltet einen Halter für X. Hier ist er.“ / *Eure Idee, gedruckt* | Idee aus den Kommentaren entwerfen, drucken, testen | je nach Wunsch |
+| D5 | Was ein Druck wirklich kostet | Filamentrolle und fertiges Teil / „So viel Material steckt in diesem Schubladen-Einsatz.“ / *Ehrlich gerechnet* | Gramm und Druckzeit aus Bambu Studio zeigen, erklären, warum Maßanfertigung mehr kostet | K1 |
+
+D4 nutzt den Vorteil des eigenen Druckers: Ideen aus der Community lassen sich in wenigen Tagen umsetzen, und die Leute, die sie vorgeschlagen haben, wollen das Ergebnis sehen.
+
