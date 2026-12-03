@@ -1,0 +1,99 @@
+{
+  "schublade_innen_mm": [
+    400.0,
+    500.0,
+    70.0
+  ],
+  "layout": "2,1,1/1,1,1,1",
+  "einstellungen": {
+    "spiel": 1.0,
+    "luecke": 0.5,
+    "hoehe_abzug": 10.0,
+    "wand": 1.6,
+    "boden": 1.2,
+    "radius": 4.0
+  },
+  "boxen": [
+    {
+      "nr": "R1-1",
+      "name": "schublade-40x50x7_R1-1_198.5x248.5x60.stl",
+      "breite": 198.5,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 142.2,
+      "gewicht_petg_g": 181.0
+    },
+    {
+      "nr": "R1-2",
+      "name": "schublade-40x50x7_R1-2_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    },
+    {
+      "nr": "R1-3",
+      "name": "schublade-40x50x7_R1-3_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    },
+    {
+      "nr": "R2-1",
+      "name": "schublade-40x50x7_R2-1_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    },
+    {
+      "nr": "R2-2",
+      "name": "schublade-40x50x7_R2-2_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    },
+    {
+      "nr": "R2-3",
+      "name": "schublade-40x50x7_R2-3_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    },
+    {
+      "nr": "R2-4",
+      "name": "schublade-40x50x7_R2-4_99x248.5x60.stl",
+      "breite": 99.0,
+      "tiefe": 248.5,
+      "hoehe": 60.0,
+      "volumen_cm3": 93.8,
+      "gewicht_petg_g": 119.0
+    }
+  ],
+  "gewicht_gesamt_petg_g": 895.0,
+  "druckplatten": [
+    [
+      "schublade-40x50x7_R1-1_198.5x248.5x60.stl"
+    ],
+    [
+      "schublade-40x50x7_R1-2_99x248.5x60.stl",
+      "schublade-40x50x7_R1-3_99x248.5x60.stl"
+    ],
+    [
+      "schublade-40x50x7_R2-1_99x248.5x60.stl",
+      "schublade-40x50x7_R2-2_99x248.5x60.stl"
+    ],
+    [
+      "schublade-40x50x7_R2-3_99x248.5x60.stl",
+      "schublade-40x50x7_R2-4_99x248.5x60.stl"
+    ]
+  ]
+}
