@@ -114,12 +114,47 @@ Mit dem eigenen Drucker bist du **Hersteller**, nicht mehr nur Händler. Daraus 
 - **Produktsicherheit (GPSR):** Name und Anschrift auf dem Produkt oder, wenn das nicht geht, auf der Verpackung. Dazu eine Artikel- oder Chargennummer, Sicherheitshinweise auf Deutsch, eine kurze schriftliche Risikobewertung je Produkt und technische Unterlagen, die du 10 Jahre aufbewahrst.
 - **Produkthaftung:** Wenn ein Haken bricht und etwas kaputt geht, haftest du. **Eine Betriebshaftpflicht mit Produkthaftpflicht** abschließen, bevor du verkaufst.
 - **Angaben zur Belastbarkeit** (z. B. „trägt 3 kg“) nur nach eigenem, dokumentiertem Test, mit Sicherheitspuffer.
-- **Lizenzen:** Verkaufe nur **eigene Designs** oder Modelle, deren Lizenz kommerzielle Nutzung ausdrücklich erlaubt. Viele Modelle auf MakerWorld, Printables und Thingiverse verbieten den Verkauf (Lizenzen mit „NC“). Auch bei offenen Systemen wie Gridfinity die Lizenz jeder einzelnen Datei prüfen. Am sichersten sind eigene Entwürfe, z. B. mit Onshape oder Tinkercad (kostenlos).
+- **Lizenzen:** Verkaufe nur **eigene Designs** oder Modelle, deren Lizenz den Verkauf von Drucken ausdrücklich erlaubt. Details in Abschnitt 5a.
 - **Kein „lebensmittelecht“:** Gedruckte Teile haben feine Rillen, in denen sich Keime halten können. Für Schubladen-Einsätze ist das unkritisch, solange nichts Unverpacktes darin liegt. Werben darfst du damit nicht.
 - **Widerrufsrecht bei Maßanfertigung:** Bei Ware, die nach den Angaben des Kunden angefertigt wird, gilt das Widerrufsrecht in der Regel nicht (§ 312g Abs. 2 Nr. 1 BGB). Das muss in der Widerrufsbelehrung und auf der Produktseite klar stehen. Für Standardgrößen (z. B. Türhaken 40 mm) gilt das Widerrufsrecht normal.
 - **Verpackungsgesetz:** Du bringst die Versandverpackung in Umlauf. Registrierung im LUCID-Register und Lizenzierung bei einem dualen System sind deshalb Pflicht.
 
 ---
+
+## 5a. Fertige Modelle nutzen (MakerWorld, Printables)
+
+Fertige Modelle sparen Entwicklungszeit. Verkaufen darfst du Drucke davon aber nur, wenn die **Lizenz des einzelnen Modells** das erlaubt. Die Lizenz steht auf der Modellseite, meist unter der Beschreibung. Recherche vom 3. Dezember 2026, Bedingungen vor der Nutzung auf der Plattform prüfen.
+
+### Welche Lizenz erlaubt was?
+
+| Lizenz | Drucke verkaufen? | Anpassen (z. B. nach Maß)? | Pflicht |
+|---|---|---|---|
+| **CC0** (gemeinfrei) | Ja | Ja | keine |
+| **CC BY** | Ja | Ja | Urheber und Lizenz nennen |
+| **CC BY-SA** | Ja | Ja, geänderte *Dateien* nur unter derselben Lizenz weitergeben | Urheber und Lizenz nennen |
+| **CC BY-ND** | Ja | **Nein**, nur unverändert | Urheber und Lizenz nennen |
+| **Alles mit „NC“** (z. B. CC BY-NC, CC BY-NC-SA) | **Nein** | – | – |
+| **MakerWorld „Standard Digital File License“** und ähnliche Standardlizenzen | **Nein**, nur private Nutzung | – | – |
+
+### Bezahlte Wege für Modelle ohne passende freie Lizenz
+
+- **MakerWorld „Commercial License Membership“:** Du schließt bei einer Designerin oder einem Designer ein Abo ab und darfst dann Drucke der Modelle im Umfang des gewählten Abos verkaufen. Preis legt die Person selbst fest, meist monatlich.
+- **Printables Store:** Manche Modelle gibt es mit Lizenz für den Verkauf, entweder mit Änderungen oder nur unverändert („no derivative“).
+- Beides kostet laufend Geld. Erst nutzen, wenn ein Produkt nachweislich verkauft.
+
+### Regeln für Ohnebohr
+
+1. **Lizenz sichern:** Beim Herunterladen die Modellseite als PDF oder Screenshot mit Datum speichern, in einem Ordner pro Produkt. Lizenzen können sich später ändern, dann hast du einen Nachweis.
+2. **Urheber nennen**, wo die Lizenz es verlangt, z. B. auf der Produktseite: „Basiert auf ‚[Modellname]‘ von [Name], Lizenz CC BY 4.0, [Link]“.
+3. **Nie die Dateien verkaufen oder weitergeben**, nur die Drucke.
+4. **Keine fremden Marken und Figuren.** Auch wenn die Lizenz des Modells den Verkauf erlaubt: Modelle mit Logos, Spielfiguren oder Markennamen (z. B. „für IKEA …“) können Rechte Dritter verletzen, die die Lizenz nicht abdeckt.
+5. **Haftung bleibt bei dir.** Wer verkauft, ist Hersteller, egal wer das Modell entworfen hat. Belastungstests also trotzdem selbst machen.
+
+### Gute Mischung für Ohnebohr
+
+- **Einfache Teile** (Schuh-Stapelhilfe, Kabelclips, Schlüsselablage) mit freier Lizenz (CC0, CC BY) übernehmen. Das spart Zeit.
+- **Das Kernprodukt** (Schubladen-Baukasten nach Maß) selbst entwerfen oder auf einem Modell mit CC BY bzw. CC BY-SA aufbauen, das Anpassungen erlaubt. Maßanfertigung ist der Grund, bei Ohnebohr zu kaufen.
+- **Achtung Konkurrenz:** Beliebte freie Modelle verkaufen viele andere auf Etsy und Kleinanzeigen auch. Bei reinen Kopien zählt nur der Preis. Abheben kannst du dich durch Maß, Auswahl, Belastungstests und Videos.
 
 ## 6. Startplan
 
