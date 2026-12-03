@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2026-12-03
 
 > Erstellt auf Basis von `docs/nische.md`, vom Inhaber bestätigt (Zielgruppe, Ton, Preisrahmen). Es gibt noch keine Kunden, Verkäufe oder Gespräche. Alles mit **(Hypothese)** markierte muss im 4-Wochen-Test oder durch Kundenrecherche bestätigt werden. **(offen)** heißt: fehlt noch, Entscheidung von dir.
@@ -12,7 +12,8 @@
 **Product type:** E-Commerce (Dropshipping über Lieferanten mit EU-Lager)
 **Business model:** Einmalkäufe. Einzelartikel ca. 10–30 €, Zonen-Sets ca. 30–60 €. Ziel-Rohmarge mindestens 30–40 %. (Hypothese, nach Lieferantenauswahl festlegen)
 **Shop-Name:** Ohnebohr
-**Slogan:** Ordnung für kleine Küchen, ganz ohne Bohren. (Domain, Marke bei DPMA/EUIPO und Social-Media-Namen noch prüfen)
+**Slogan:** Ordnung für kleine Küchen, ganz ohne Bohren.
+**Namensprüfung:** Inhaber hat am 2026-12-03 gesucht und keine bestehende Nutzung von „Ohnebohr“ gefunden (Domain, Marke, Social Media). Keine eingetragene Marke, Anmeldung beim DPMA (ab ca. 290 €) später, wenn der Shop läuft.
 
 ## Target Audience
 **Target customers:** Privatpersonen in Deutschland, die zur Miete in kleinen Wohnungen mit wenig Küchenstauraum leben.
@@ -130,5 +131,6 @@ Vorerst keine Werbung. Erst wenn ein Produkt kostenlos Interesse zeigt.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-03) — Namensprüfung ergänzt: „Ohnebohr“ laut Suche des Inhabers frei, Markenanmeldung zurückgestellt.
 - v2 (2026-12-03) — Shop-Name „Ohnebohr“ und Slogan ergänzt, Entscheidung unter Learnings festgehalten.
 - v1 (2026-12-03) — Initial context aus `docs/nische.md` (Nische A), vom Inhaber bestätigt.
