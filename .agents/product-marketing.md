@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2026-12-03
 
 > Erstellt auf Basis von `docs/nische.md`, vom Inhaber bestätigt (Zielgruppe, Ton, Preisrahmen). Es gibt noch keine Kunden, Verkäufe oder Gespräche. Alles mit **(Hypothese)** markierte muss im 4-Wochen-Test oder durch Kundenrecherche bestätigt werden. **(offen)** heißt: fehlt noch, Entscheidung von dir.
@@ -11,7 +11,8 @@
 **Product category:** Küchenorganisation / Aufbewahrung. Kunden suchen nach Begriffen wie „Küche Organisation“, „Schubladen Organizer“, „Gewürzregal ohne Bohren“, „kleine Küche Stauraum“. (Hypothese, Suchbegriffe mit Keyword-Recherche prüfen)
 **Product type:** E-Commerce (Dropshipping über Lieferanten mit EU-Lager)
 **Business model:** Einmalkäufe. Einzelartikel ca. 10–30 €, Zonen-Sets ca. 30–60 €. Ziel-Rohmarge mindestens 30–40 %. (Hypothese, nach Lieferantenauswahl festlegen)
-**Shop-Name:** (offen)
+**Shop-Name:** Ohnebohr
+**Slogan:** Ordnung für kleine Küchen, ganz ohne Bohren. (Domain, Marke bei DPMA/EUIPO und Social-Media-Namen noch prüfen)
 
 ## Target Audience
 **Target customers:** Privatpersonen in Deutschland, die zur Miete in kleinen Wohnungen mit wenig Küchenstauraum leben.
@@ -97,7 +98,7 @@ Nicht relevant (B2C, eine Person entscheidet).
 - Errors: Fehler zugeben und sofort eine Lösung anbieten
 - Sales: Ergebnis zeigen statt anpreisen
 - Social: vorher/nachher, kurze Tipps, Alltag in kleinen Küchen
-**Terms we own:** „ohne Bohren“, „Küchenzone“
+**Terms we own:** „Ohnebohr“, „ohne Bohren“, „Küchenzone“
 **Never use (and why):** „Viral auf TikTok“, weil es billig wirkt und nicht belegbar ist. Künstliche Verknappung („Nur noch 2 Stück!“), weil sie unehrlich ist und in Deutschland abmahngefährdet.
 
 ## Proof Points
@@ -123,9 +124,11 @@ Vorerst keine Werbung. Erst wenn ein Produkt kostenlos Interesse zeigt.
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-03 | Shop-Name „Ohnebohr“ gewählt: Kernversprechen im Namen, offen für spätere Erweiterung auf Bad und Flur | Entscheidung des Inhabers | alle | active |
 | 2026-12-03 | Nische A („Ordnung für kleine Mietküchen, ohne Bohren“) gewählt; Nische B (Schreibtisch-Setup) als Ausweichoption | Entscheidung, Begründung in `docs/nische.md` | alle | active |
 | 2026-12-03 | Keine Elektronik ins Sortiment | Elektrogesetz und Batteriegesetz: Aufwand zu hoch für Budget und Zeit | Sortiment | active |
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2026-12-03) — Shop-Name „Ohnebohr“ und Slogan ergänzt, Entscheidung unter Learnings festgehalten.
 - v1 (2026-12-03) — Initial context aus `docs/nische.md` (Nische A), vom Inhaber bestätigt.
