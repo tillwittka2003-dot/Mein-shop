@@ -123,6 +123,8 @@ Mit dem eigenen Drucker bist du **Hersteller**, nicht mehr nur Händler. Daraus 
 
 ## 5a. Fertige Modelle nutzen (MakerWorld, Printables)
 
+> **Achtung Etsy:** Etsy verlangt seit Juni 2025 für 3D-Drucke **eigene Designs**, laut Berichten auch bei gekaufter Lizenz. Fertige Modelle aus diesem Abschnitt deshalb **nicht auf Etsy** verkaufen, nur später im eigenen Shop. Details: `docs/etsy-start.md`, Abschnitt 1.
+
 Fertige Modelle sparen Entwicklungszeit. Verkaufen darfst du Drucke davon aber nur, wenn die **Lizenz des einzelnen Modells** das erlaubt. Die Lizenz steht auf der Modellseite, meist unter der Beschreibung. Recherche vom 3. Dezember 2026, Bedingungen vor der Nutzung auf der Plattform prüfen.
 
 ### Welche Lizenz erlaubt was?
