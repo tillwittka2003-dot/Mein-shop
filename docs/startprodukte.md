@@ -99,7 +99,16 @@ Rohmarge  = Rohgewinn ÷ Verkaufspreis
 
 ## 5. Lieferanten finden
 
-Gesucht sind Dropshipping-Lieferanten mit **Lager in der EU**. Beispiele für Plattformen, die solche Lieferanten anbieten, sind BigBuy, CJdropshipping (EU-Lager auswählen), Syncee und Spocket. Das ist keine Empfehlung: Die Plattformen habe ich nicht geprüft, Konditionen und Sortiment ändern sich.
+Gesucht sind Dropshipping-Lieferanten mit **Lager in der EU**. Recherche vom 3. Dezember 2026, Preise laut Anbieter- und Vergleichsseiten. Die Angaben widersprechen sich teilweise, deshalb vor der Anmeldung auf der Seite des Anbieters prüfen.
+
+| Anbieter | Lager | Fixkosten | Passt zum Budget unter 300 €? |
+|---|---|---|---|
+| **CJdropshipping** | u. a. Deutschland (Frankfurt) und Polen | Grundtarif ohne Monatsgebühr; bezahlt wird pro Bestellung (Ware, Versand, Bearbeitung). Bezahltarife optional. | **Ja, erste Wahl zum Start** |
+| AliExpress (Filter „Versand aus“ Deutschland bzw. EU) | je nach Händler | keine | Für die **Testbestellung** gut. Für den laufenden Shop schwerer: wechselnde Händler, Bestand und Unterlagen zur Produktsicherheit sind oft unklar. |
+| Spocket | EU- und US-Lieferanten | ab ca. 40 $ pro Monat | Nein, frisst in 3 Monaten fast die Hälfte des Budgets |
+| BigBuy | Spanien | ca. 69–120 € pro Monat plus Anmeldegebühr | Nein |
+
+**Wichtig bei CJdropshipping:** Nicht jedes Produkt liegt im deutschen Lager, auch wenn das Lager existiert. Beim einzelnen Produkt das Lager „DE“ oder „EU“ auswählen und prüfen, dass es dort vorrätig ist. Bei Versand aus China fällt für Kleinsendungen in die EU seit 2026 zusätzlich ein pauschaler Zoll an. Auch das spricht für das EU-Lager.
 
 **Checkliste pro Lieferant:**
 - [ ] Ware liegt im EU-Lager, Lieferzeit nach Deutschland 2–7 Tage
