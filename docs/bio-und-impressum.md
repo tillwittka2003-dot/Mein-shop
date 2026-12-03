@@ -1,5 +1,12 @@
 # Ohnebohr: Bio-Texte und Impressum
 
+> **Ergänzung nach der Umstellung auf 3D-Druck und vier Kategorien (3. Dezember 2026):**
+> - Name auf allen Plattformen: **Ohnebohr | Ordnung ohne Bohren** (30 Zeichen)
+> - TikTok-Bio: **Ordnung ohne Bohren für Küche, Bad, Flur und Schreibtisch. Passend gedruckt.** (76 Zeichen)
+> - Instagram-Bio: **Ordnung ohne Bohren für kleine Mietwohnungen.** / **Für deine Maße im 3D-Drucker gedruckt.** / **Shop startet bald. Impressum ↓** (115 Zeichen)
+>
+> Die Texte unten stammen aus der Zeit, als nur Küche geplant war. Die Impressum-Vorlage gilt unverändert. Neu ist nur, dass du als Hersteller Name und Anschrift auch auf Produkt oder Verpackung angeben musst (siehe `docs/sortiment-3d-druck.md`, Abschnitt 5).
+
 Stand: 3. Dezember 2026 · Grundlage: `.agents/product-marketing.md`, `docs/content-plan.md`
 
 ---

@@ -1,5 +1,7 @@
 # Ohnebohr: Produktseiten-Texte
 
+> **Überholt (3. Dezember 2026):** Die Texte gehören zu den früheren Dropshipping-Produkten P1–P5. Für das gedruckte Sortiment (`docs/sortiment-3d-druck.md`) entstehen neue Texte. Wiederverwendbar sind die Bausteine für alle Seiten, die Begründungen und die Tabelle „Nicht geschrieben, und was es dafür braucht“.
+
 Stand: 3. Dezember 2026 · Grundlage: Skill `copywriting`, `.agents/product-marketing.md`, `docs/startprodukte.md`
 
 **Ausgangslage (Diagnose nach `copywriting`):** Situation A, leeres Blatt. Es gibt noch keine Texte, keine Kundenstimmen und keine geprüften Produktdaten. Der Blickwinkel kommt aus dem Marketing-Dokument. **Fakten werden nicht erfunden.**
