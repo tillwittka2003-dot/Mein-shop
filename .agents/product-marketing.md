@@ -1,9 +1,9 @@
 # Product Marketing Context
 
-**Document version:** v1 (Entwurf)
+**Document version:** v1
 **Last updated:** 2026-12-03
 
-> Entwurf auf Basis von `docs/nische.md`. Es gibt noch keine Kunden, Verkäufe oder Gespräche. Alles mit **(Hypothese)** markierte muss im 4-Wochen-Test oder durch Kundenrecherche bestätigt werden. **(offen)** heißt: fehlt noch, Entscheidung von dir.
+> Erstellt auf Basis von `docs/nische.md`, vom Inhaber bestätigt (Zielgruppe, Ton, Preisrahmen). Es gibt noch keine Kunden, Verkäufe oder Gespräche. Alles mit **(Hypothese)** markierte muss im 4-Wochen-Test oder durch Kundenrecherche bestätigt werden. **(offen)** heißt: fehlt noch, Entscheidung von dir.
 
 ## Product Overview
 **One-liner:** Ordnung für kleine Mietküchen, ganz ohne Bohren.
@@ -128,4 +128,4 @@ Vorerst keine Werbung. Erst wenn ein Produkt kostenlos Interesse zeigt.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
-- v1 (2026-12-03) — Initial context (Entwurf aus `docs/nische.md`, Nische A gewählt).
+- v1 (2026-12-03) — Initial context aus `docs/nische.md` (Nische A), vom Inhaber bestätigt.
