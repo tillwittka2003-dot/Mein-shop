@@ -1,19 +1,21 @@
 # Product Marketing Context
 
-**Document version:** v5
-**Last updated:** 2026-12-03
+**Document version:** v6
+**Last updated:** 2026-12-22
 
 > Erstellt auf Basis von `docs/nische.md`, vom Inhaber bestätigt (Zielgruppe, Ton, Preisrahmen). Es gibt noch keine Kunden, Verkäufe oder Gespräche. Alles mit **(Hypothese)** markierte muss im 4-Wochen-Test oder durch Kundenrecherche bestätigt werden. **(offen)** heißt: fehlt noch, Entscheidung von dir.
 
+> **Neue Richtung seit 2026-12-22:** lustige Halter für Handy, Kopfhörer und Controller, keine Küchenprodukte. „Product Overview“ und „Terms we own“ sind aktuell. Zielgruppe, Probleme, Konkurrenz, Abgrenzung, Einwände und Kundensprache beschreiben noch die Küchen-Idee und müssen neu erarbeitet werden.
+
 ## Product Overview
-**One-liner:** Ordnung für kleine Mietwohnungen, ganz ohne Bohren und passend für dich gedruckt.
-**What it does:** Ein kleiner Online-Shop mit selbst im 3D-Druck hergestellten Ordnungshelfern für Küche, Bad, Flur und Schreibtisch. Schubladen-Einsätze werden nach den Maßen der Kundin oder des Kunden gedruckt, Haken und Halter passend zur Stärke von Tür, Tischplatte oder Duschwand. Alles klemmt, steht oder hängt, ohne zu bohren. Sortiment und Margen: `docs/sortiment-3d-druck.md`.
-**Product category:** Ordnung und Aufbewahrung für die Wohnung, Schwerpunkt Küche. Kunden suchen nach Begriffen wie „Schubladen Organizer“, „Gewürzregal ohne Bohren“, „Türhaken ohne Bohren“, „Duschwand Haken“, „Headset Halter Tisch“. (Hypothese, Suchbegriffe mit Keyword-Recherche prüfen)
+**One-liner:** Coole Halter für Handy, Kopfhörer und Controller aus dem 3D-Drucker.
+**What it does:** Ein kleiner Shop mit selbst gedruckten Tischhaltern in Form von Figuren und Dingen. Geplant: Dackel, Schleife, Fliege (Handy), Geist, Kaktus (Kopfhörer), Krake, Monster (Controller). Noch ist keiner entworfen oder gedruckt.
+**Product category:** Handyhalter, Kopfhörerhalter, Controller-Halter, Schreibtisch-Deko, Geschenke. (Hypothese, Suchbegriffe prüfen)
 **Product type:** E-Commerce, eigene Herstellung im 3D-Druck (Bambu Lab P2S). Kein Dropshipping.
-**Business model:** Einmalkäufe. Kleine Klemm- und Hängeteile ca. 13–15 €, Maßanfertigungen ca. 25–30 €. Geschätzte Rohmarge 50–60 % ohne eigene Arbeitszeit. (Hypothese, mit echten Druckwerten prüfen)
-**Shop-Name:** Ohnebohr
-**Slogan:** Ordnung ohne Bohren, passend für dich gedruckt.
-**Namensprüfung:** Inhaber hat am 2026-12-03 gesucht und keine bestehende Nutzung von „Ohnebohr“ gefunden (Domain, Marke, Social Media). Keine eingetragene Marke, Anmeldung beim DPMA (ab ca. 290 €) später, wenn der Shop läuft.
+**Business model:** Einmalkäufe. Beispielpreise auf der Website 12,90–19,90 €, noch nicht mit echten Druckwerten gerechnet.
+**Shop-Name:** EinfachGehalten
+**Slogan:** Einfach gehalten. Nur nicht langweilig.
+**Namensprüfung:** Kurze Websuche am 2026-12-22 ohne Treffer für einen Shop dieses Namens. Etsy, DPMAregister, TMview, Domain und Social Media sind noch nicht geprüft.
 
 ## Target Audience
 **Target customers:** Privatpersonen in Deutschland, die zur Miete in kleinen Wohnungen mit wenig Stauraum leben. Zweite Gruppe für die Kategorie Schreibtisch & Gaming: Leute mit Homeoffice- oder Gaming-Platz.
@@ -103,7 +105,7 @@ Nicht relevant (B2C, eine Person entscheidet).
 - Errors: Fehler zugeben und sofort eine Lösung anbieten
 - Sales: Ergebnis zeigen statt anpreisen
 - Social: vorher/nachher, kurze Tipps, Alltag in kleinen Küchen
-**Terms we own:** „Ohnebohr“, „ohne Bohren“, „Küchenzone“
+**Terms we own:** „EinfachGehalten“, „Einfach gehalten. Nur nicht langweilig.“
 **Never use (and why):** „Viral auf TikTok“, weil es billig wirkt und nicht belegbar ist. Künstliche Verknappung („Nur noch 2 Stück!“), weil sie unehrlich ist und in Deutschland abmahngefährdet.
 
 ## Proof Points
@@ -129,15 +131,18 @@ Vorerst keine Werbung. Erst wenn ein Produkt kostenlos Interesse zeigt.
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-22 | Shop-Name „EinfachGehalten“ statt „Ohnebohr“, weil der alte Name nicht zu Haltern passt | Entscheidung des Inhabers | alle | active |
+| 2026-12-22 | Lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung | Entscheidung des Inhabers | Sortiment, Texte, Website | active |
 | 2026-12-03 | Start auf Etsy statt eigenem Shop; auf Etsy nur eigene Designs (Etsy-Regel für 3D-Drucke seit Juni 2025). Test 6 Wochen, Abbruch bei weniger als 5 Verkäufen mit 5 Angeboten und 15 Videos | Entscheidung des Inhabers, `docs/etsy-start.md` | Vertrieb, Sortiment | active |
-| 2026-12-03 | Vier Kategorien: Küche (Kern), Bad, Flur & Garderobe, Schreibtisch & Gaming. Start mit 6 Produkten, je Kategorie mindestens eines | Entscheidung des Inhabers, `docs/sortiment-3d-druck.md` | Sortiment, Shop-Struktur | active |
+| 2026-12-03 | Vier Kategorien: Küche (Kern), Bad, Flur & Garderobe, Schreibtisch & Gaming. Start mit 6 Produkten, je Kategorie mindestens eines | Entscheidung des Inhabers, `docs/sortiment-3d-druck.md` | Sortiment, Shop-Struktur | retired: ersetzt durch Halter für Handy, Kopfhörer und Controller |
 | 2026-12-03 | Nur selbst gedruckte Produkte (Bambu Lab P2S), kein Dropshipping. Grund: CJ führt kaum passende Küchenprodukte im EU-Lager | Entscheidung des Inhabers nach Lieferantensuche | Sortiment, Margen, Produkttexte | active |
-| 2026-12-03 | Shop-Name „Ohnebohr“ gewählt: Kernversprechen im Namen, offen für spätere Erweiterung auf Bad und Flur | Entscheidung des Inhabers | alle | active |
+| 2026-12-03 | Shop-Name „Ohnebohr“ gewählt: Kernversprechen im Namen, offen für spätere Erweiterung auf Bad und Flur | Entscheidung des Inhabers | alle | retired: ersetzt durch „EinfachGehalten“ |
 | 2026-12-03 | Nische A („Ordnung für kleine Mietküchen, ohne Bohren“) gewählt; Nische B (Schreibtisch-Setup) als Ausweichoption | Entscheidung, Begründung in `docs/nische.md` | alle | retired: durch vier Kategorien ersetzt, Küche bleibt Kern, Schreibtisch ist jetzt eigene Kategorie |
 | 2026-12-03 | Keine Elektronik ins Sortiment | Elektrogesetz und Batteriegesetz: Aufwand zu hoch für Budget und Zeit | Sortiment | active |
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v6 (2026-12-22) — Neuer Name „EinfachGehalten“, neuer Slogan, neue Produktrichtung Halter.
 - v5 (2026-12-03) — Vertrieb zunächst über Etsy; Etsy-Regel „nur eigene Designs“ und Abbruchkriterium unter Learnings.
 - v4 (2026-12-03) — Umstellung auf eigenen 3D-Druck und vier Kategorien: Produktüberblick, Slogan, Zielgruppe, Konkurrenz, Abgrenzung (passend gedruckt), Einwände und Learnings angepasst.
 - v3 (2026-12-03) — Namensprüfung ergänzt: „Ohnebohr“ laut Suche des Inhabers frei, Markenanmeldung zurückgestellt.

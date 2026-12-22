@@ -1,8 +1,10 @@
-# Ohnebohr: Start auf Etsy
+# EinfachGehalten: Start auf Etsy
+
+> **Stand 22. Dezember 2026:** Der Shop heißt jetzt EinfachGehalten (vorher Ohnebohr) und verkauft lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung. Abschnitt 4 ist angepasst. Die Angebote in Abschnitt 5 und 6 sind noch für Schubladen-Einsätze und werden ersetzt, sobald der erste Halter gedruckt ist. Den K1-Preis unten nicht verwenden: Er rechnet mit 200 g Filament, eine große Schublade braucht etwa 900 g.
 
 Stand: 3. Dezember 2026 · Grundlage: `docs/sortiment-3d-druck.md`, `.agents/product-marketing.md`, Skill `copywriting`
 
-**Entscheidung des Inhabers:** Ohnebohr startet auf Etsy statt mit eigenem Shop. Der eigene Shop kommt erst, wenn sich auf Etsy zeigt, dass Leute kaufen.
+**Entscheidung des Inhabers:** EinfachGehalten startet auf Etsy statt mit eigenem Shop. Der eigene Shop kommt erst, wenn sich auf Etsy zeigt, dass Leute kaufen.
 
 > Gebühren und Regeln stammen aus einer Websuche vom 3. Dezember 2026. Die Quellen widersprechen sich teilweise. **Vor dem Start die offiziellen Etsy-Seiten prüfen**, vor allem die Gebührenübersicht und die Etsy-Hausregeln („Creativity Standards“). Keine Rechtsberatung.
 
@@ -12,7 +14,7 @@ Stand: 3. Dezember 2026 · Grundlage: `docs/sortiment-3d-druck.md`, `.agents/pro
 
 Seit Juni 2025 verlangt Etsy, dass 3D-gedruckte Artikel **auf einem eigenen Design des Verkäufers** beruhen. Laut Berichten fallen darunter auch Modelle, für die du eine kommerzielle Lizenz hast. Etsy hat die Regel nicht in allen Punkten klargestellt, Verstöße können aber bis zur Sperrung des Shops führen.
 
-**Was das für Ohnebohr heißt:**
+**Was das für EinfachGehalten heißt:**
 - **Auf Etsy nur selbst entworfene Produkte anbieten.** Fertige Modelle von MakerWorld oder Printables, auch mit CC-BY-Lizenz oder gekaufter Lizenz, **nicht** auf Etsy verkaufen. Abschnitt 5a in `docs/sortiment-3d-druck.md` gilt nur für einen späteren eigenen Shop.
 - Das passt zum Plan: Der Schubladen-Einsatz nach Maß (K1) entsteht ohnehin als eigenes Design.
 - Entwürfe und Zwischenstände speichern (Dateien mit Datum, Screenshots aus dem Konstruktionsprogramm). So kannst du bei Nachfragen von Etsy zeigen, dass das Design von dir ist.
@@ -57,15 +59,15 @@ Die Gebühren kosten bei K1 etwa 2,40 € mehr als ein eigener Shop. Dafür spar
 
 ## 4. Shop einrichten
 
-- **Shopname:** `Ohnebohr`
+- **Shopname:** `EinfachGehalten`
 - **Sprache, Land, Währung:** Deutsch, Deutschland, Euro
-- **Logo und Titelbild:** schlicht, Name gut lesbar. Titelbild z. B. eine aufgeräumte Schublade mit deinen Einsätzen.
+- **Logo und Titelbild:** Name gut lesbar, bunt wie auf der Website. Als Titelbild ein echtes Foto deiner gedruckten Halter.
 - **Shop-Titel (kurzer Satz unter dem Namen):**
-  > Ordnung ohne Bohren, passend für dich gedruckt
+  > Einfach gehalten. Nur nicht langweilig.
 - **„Über uns“:**
-  > Ohnebohr entstand in einer kleinen Mietküche, in der nichts in die Schubladen passte und Bohren keine Option war. Deshalb drucke ich Ordnungshelfer, die genau zu deinen Maßen passen: Schubladen-Einsätze für deine Schublade, Haken für deine Tür. Jedes Teil wird nach deiner Bestellung in Deutschland gedruckt, aus PETG, und vorher von mir getestet.
+  > Bei EinfachGehalten bekommen Handy, Kopfhörer und Controller einen Platz mit Charakter: auf einem Dackel, hinter einer Schleife oder im Maul eines Monsters. Jeder Halter wird nach deiner Bestellung in Deutschland im 3D-Drucker gedruckt, in der Farbe, die du aussuchst.
 
-  [NEED: anpassen, damit es stimmt. Wenn deine Küche anders war, schreib, wie es wirklich war.]
+  [NEED: nur Halter nennen, die du wirklich anbietest.]
 - **Impressum, Widerrufsbelehrung, Datenschutz:** in den Shop-Einstellungen in die Felder für rechtliche Angaben eintragen (Bezeichnung bei Etsy kann abweichen). Impressum-Vorlage: `docs/bio-und-impressum.md`.
 - **Angaben zur Produktsicherheit (GPSR):** Etsy hat dafür eigene Felder im Angebot. Hersteller bist du, also deinen Namen und deine Anschrift eintragen.
 
@@ -127,7 +129,7 @@ GUT ZU WISSEN
 WIDERRUF
 Da der Einsatz nach deinen Maßen angefertigt wird, ist ein Widerruf ausgeschlossen (§ 312g Abs. 2 Nr. 1 BGB). Wenn er trotz richtiger Maße nicht passt, melde dich, und wir finden eine Lösung.
 
-Hersteller: Ohnebohr, [Vorname Nachname], [Anschrift]
+Hersteller: EinfachGehalten, [Vorname Nachname], [Anschrift]
 ```
 
 **Begründungen:**

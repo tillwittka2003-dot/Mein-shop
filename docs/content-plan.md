@@ -1,10 +1,12 @@
-# Ohnebohr: Plan für die ersten Videos und Pins
+# EinfachGehalten: Plan für die ersten Videos und Pins
 
-> **Anpassung (3. Dezember 2026):** Ohnebohr druckt seine Produkte jetzt selbst (`docs/sortiment-3d-druck.md`). Woche 1 (V1–V5) bleibt unverändert. In V6–V12 ersetzen die gedruckten Produkte die früheren Dropshipping-Teile: Statt Auspacken zeigst du Entwurf, Druck im Zeitraffer und Einbau. Neue Video-Ideen dafür stehen in Abschnitt 7 am Ende.
+> **Stand 22. Dezember 2026:** Der Shop heißt jetzt EinfachGehalten (vorher Ohnebohr) und verkauft lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung. Die Videos unten zeigen noch die Küche und müssen für die Halter neu geplant werden.
+
+> **Anpassung (3. Dezember 2026):** EinfachGehalten druckt seine Produkte jetzt selbst (`docs/sortiment-3d-druck.md`). Woche 1 (V1–V5) bleibt unverändert. In V6–V12 ersetzen die gedruckten Produkte die früheren Dropshipping-Teile: Statt Auspacken zeigst du Entwurf, Druck im Zeitraffer und Einbau. Neue Video-Ideen dafür stehen in Abschnitt 7 am Ende.
 
 Stand: 3. Dezember 2026 · Grundlage: Skill `social` (Kurzvideo-Formate, Hooks, Aufwärmen eines neuen Accounts, Takt), `.agents/product-marketing.md`, `docs/startprodukte.md`
 
-**Ziel der ersten 3 Wochen:** herausfinden, welches Videoformat für Ohnebohr Reichweite und Speicherungen bringt. Das passiert, **bevor** der Shop online ist (Test-Plan in `docs/nische.md`, Woche 2–4). Gemessen wird in Speicherungen, Kommentaren und Folgern, noch nicht in Verkäufen.
+**Ziel der ersten 3 Wochen:** herausfinden, welches Videoformat für EinfachGehalten Reichweite und Speicherungen bringt. Das passiert, **bevor** der Shop online ist (Test-Plan in `docs/nische.md`, Woche 2–4). Gemessen wird in Speicherungen, Kommentaren und Folgern, noch nicht in Verkäufen.
 
 ---
 
@@ -33,7 +35,7 @@ Stand: 3. Dezember 2026 · Grundlage: Skill `social` (Kurzvideo-Formate, Hooks, 
 
 ## 2. Woche 0 (ab sofort, während das Testpaket unterwegs ist)
 
-**Accounts anlegen:** `@ohnebohr` auf TikTok, Instagram (Business-Konto) und Pinterest (Business-Konto, kostenlos), wenn der Name frei ist.
+**Accounts anlegen:** `@einfachgehalten` auf TikTok, Instagram (Business-Konto) und Pinterest (Business-Konto, kostenlos), wenn der Name frei ist.
 
 **Bio-Vorschlag:**
 > Ordnung für kleine Küchen, ganz ohne Bohren. Mietwohnungs-Tipps und Vorher-nachher-Videos.
@@ -63,7 +65,7 @@ Legende Produkt: ✖ ohne Produkt drehbar · P1–P5 siehe `docs/startprodukte.m
 | # | Thema | Format | Hook (Bild / gesprochen / Text) | Ablauf | Abschluss | Produkt |
 |---|---|---|---|---|---|---|
 | **V6** | Auspacken und Aufbau, ehrlich | Test | Paket auf dem Tisch / „Hält der Unterspülen-Organizer, was er verspricht? Ich bau ihn auf.“ / *Ehrlicher Test* | Lieferzeit nennen, auspacken, Aufbau im Zeitraffer, Verarbeitung zeigen (Kanten, Schienen, Stabilität) | „Morgen kommt er in meinen Unterschrank.“ | P2 |
-| **V7** ⭐ | Teil 2: Unterschrank vorher/nachher | Vorher-nachher | **Das Ergebnis zuerst zeigen**, dann Schnitt aufs Chaos aus V1 / „Gleicher Schrank, 20 Minuten, kein Bohrloch.“ / *Unterschrank: vorher und nachher* | Kurzer Rückblick, ausräumen, Organizer, Drehteller und Einhängekorb rein, einräumen im Zeitraffer, langsamer Schwenk übers Ergebnis | „Alle drei Teile sind bald als Set bei Ohnebohr. Folgen, dann verpasst du den Start nicht.“ | P1, P2, P5 |
+| **V7** ⭐ | Teil 2: Unterschrank vorher/nachher | Vorher-nachher | **Das Ergebnis zuerst zeigen**, dann Schnitt aufs Chaos aus V1 / „Gleicher Schrank, 20 Minuten, kein Bohrloch.“ / *Unterschrank: vorher und nachher* | Kurzer Rückblick, ausräumen, Organizer, Drehteller und Einhängekorb rein, einräumen im Zeitraffer, langsamer Schwenk übers Ergebnis | „Alle drei Teile sind bald als Set bei EinfachGehalten. Folgen, dann verpasst du den Start nicht.“ | P1, P2, P5 |
 | **V8** | Der leere Platz unter dem Schrankboden | Kurz und befriedigend (10 Sek.) | Hand zeigt in die leere Lücke / „Dieser Platz in deinem Schrank ist leer.“ / *Noch* | Einhängekorb draufschieben, füllen, fertig | Keine Ansage nötig, im Text: „Passt auf Böden bis X cm“ (echtes Maß) | P1 |
 | **V9** | Warum hinten im Schrank immer etwas abläuft | Problem und Lösung | Abgelaufene Flasche aus der hintersten Ecke / „Das stand zwei Jahre hinten im Schrank.“ / *Das Problem mit der hinteren Reihe* | Hand muss alles umräumen, dann Drehteller rein, einmal drehen, alles erreichbar | „Was war das Älteste, das du je hinten im Schrank gefunden hast?“ | P5 |
 | **V10** | Einräumen ohne Worte | Ruhiges Einräum-Video | Leerer, sauberer Organizer / kein Sprechen / *Einräumen, ganz in Ruhe* | Langsam einräumen, Geräusche der Dinge, ruhiger Sound aus der kommerziellen Bibliothek | Text am Ende: „Ordnung, ganz ohne Bohren.“ | P1, P2, P5 |

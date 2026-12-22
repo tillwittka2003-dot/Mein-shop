@@ -1,4 +1,6 @@
-# Ohnebohr: Sortiment aus dem eigenen 3D-Drucker
+# EinfachGehalten: Sortiment aus dem eigenen 3D-Drucker
+
+> **Stand 22. Dezember 2026:** Der Shop heißt jetzt EinfachGehalten (vorher Ohnebohr) und verkauft lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung. Die Küchen-, Bad- und Flurprodukte unten sind zurückgestellt. Herstellerpflichten (Abschnitt 5) und Lizenzen (5a) gelten weiter.
 
 Stand: 3. Dezember 2026 · Ersetzt das Dropshipping-Sortiment aus `docs/startprodukte.md`
 
@@ -144,7 +146,7 @@ Fertige Modelle sparen Entwicklungszeit. Verkaufen darfst du Drucke davon aber n
 - **Printables Store:** Manche Modelle gibt es mit Lizenz für den Verkauf, entweder mit Änderungen oder nur unverändert („no derivative“).
 - Beides kostet laufend Geld. Erst nutzen, wenn ein Produkt nachweislich verkauft.
 
-### Regeln für Ohnebohr
+### Regeln für EinfachGehalten
 
 1. **Lizenz sichern:** Beim Herunterladen die Modellseite als PDF oder Screenshot mit Datum speichern, in einem Ordner pro Produkt. Lizenzen können sich später ändern, dann hast du einen Nachweis.
 2. **Urheber nennen**, wo die Lizenz es verlangt, z. B. auf der Produktseite: „Basiert auf ‚[Modellname]‘ von [Name], Lizenz CC BY 4.0, [Link]“.
@@ -152,10 +154,10 @@ Fertige Modelle sparen Entwicklungszeit. Verkaufen darfst du Drucke davon aber n
 4. **Keine fremden Marken und Figuren.** Auch wenn die Lizenz des Modells den Verkauf erlaubt: Modelle mit Logos, Spielfiguren oder Markennamen (z. B. „für IKEA …“) können Rechte Dritter verletzen, die die Lizenz nicht abdeckt.
 5. **Haftung bleibt bei dir.** Wer verkauft, ist Hersteller, egal wer das Modell entworfen hat. Belastungstests also trotzdem selbst machen.
 
-### Gute Mischung für Ohnebohr
+### Gute Mischung für EinfachGehalten
 
 - **Einfache Teile** (Schuh-Stapelhilfe, Kabelclips, Schlüsselablage) mit freier Lizenz (CC0, CC BY) übernehmen. Das spart Zeit.
-- **Das Kernprodukt** (Schubladen-Baukasten nach Maß) selbst entwerfen oder auf einem Modell mit CC BY bzw. CC BY-SA aufbauen, das Anpassungen erlaubt. Maßanfertigung ist der Grund, bei Ohnebohr zu kaufen.
+- **Das Kernprodukt** (Schubladen-Baukasten nach Maß) selbst entwerfen oder auf einem Modell mit CC BY bzw. CC BY-SA aufbauen, das Anpassungen erlaubt. Maßanfertigung ist der Grund, bei EinfachGehalten zu kaufen.
 - **Achtung Konkurrenz:** Beliebte freie Modelle verkaufen viele andere auf Etsy und Kleinanzeigen auch. Bei reinen Kopien zählt nur der Preis. Abheben kannst du dich durch Maß, Auswahl, Belastungstests und Videos.
 
 ## 6. Startplan
