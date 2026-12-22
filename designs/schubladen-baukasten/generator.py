@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ohnebohr Schubladen-Baukasten: erzeugt passende Boxen für eine Schublade als STL.
+"""EinfachGehalten Schubladen-Baukasten: erzeugt passende Boxen für eine Schublade als STL.
 
 Beispiel (Schublade innen 40 x 50 x 7 cm):
     python3 generator.py --breite 400 --tiefe 500 --hoehe 70 --layout "2,1,1/1,1,1,1"
@@ -101,7 +101,7 @@ def vorschau(boxen, args, pfad):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Ohnebohr Schubladen-Baukasten")
+    ap = argparse.ArgumentParser(description="EinfachGehalten Schubladen-Baukasten")
     ap.add_argument("--breite", type=float, required=True, help="Innenbreite der Schublade (mm, links-rechts)")
     ap.add_argument("--tiefe", type=float, required=True, help="Innentiefe der Schublade (mm, vorne-hinten)")
     ap.add_argument("--hoehe", type=float, required=True, help="Innenhöhe der Schublade (mm)")

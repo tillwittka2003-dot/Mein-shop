@@ -1,6 +1,6 @@
-# Ohnebohr Schubladen-Baukasten
+# EinfachGehalten Schubladen-Baukasten
 
-Eigenes Design von Ohnebohr: offene Boxen mit abgerundeten Ecken, die zusammen eine Schublade genau ausfüllen. Der Generator erzeugt aus den Innenmaßen der Schublade fertige STL-Dateien für Bambu Studio.
+Eigenes Design von EinfachGehalten: offene Boxen mit abgerundeten Ecken, die zusammen eine Schublade genau ausfüllen. Der Generator erzeugt aus den Innenmaßen der Schublade fertige STL-Dateien für Bambu Studio.
 
 ## Fertige Dateien für deine Schublade (40 × 50 × 7 cm)
 
@@ -57,4 +57,4 @@ Für Kundenbestellungen auf Etsy: Maße aus dem Personalisierungsfeld eintragen,
 
 ## Herkunft des Designs
 
-Erstellt am 3. Dezember 2026 für Ohnebohr, mit Hilfe von KI (Claude) als Programm umgesetzt. Kein fremdes Modell als Vorlage. Wenn Etsy beim Einstellen nach dem Einsatz von KI fragt, entsprechend angeben.
+Erstellt am 3. Dezember 2026 für EinfachGehalten, mit Hilfe von KI (Claude) als Programm umgesetzt. Kein fremdes Modell als Vorlage. Wenn Etsy beim Einstellen nach dem Einsatz von KI fragt, entsprechend angeben.
