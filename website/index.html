@@ -2,8 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Ohnebohr</title>
-<meta name="claude:search" content="Shop-Website Ohnebohr für lustige Tischhalter aus dem 3D-Drucker: Handyhalter als Dackel, Schleife oder Fliege, dazu Halter für Kopfhörer und Controller. Man filtert die Halter, wählt eine Farbe, sieht sie sofort in der Zeichnung und legt sie in den Warenkorb. Fliederfarbene Seite mit großen gezeichneten Figuren. Vorschau, Bestellen geht noch nicht.">
+<title>EinfachGehalten</title>
+<meta name="claude:search" content="Shop-Website EinfachGehalten für lustige Tischhalter aus dem 3D-Drucker: Handyhalter als Dackel, Schleife oder Fliege, dazu Halter für Kopfhörer und Controller. Man filtert die Halter, wählt eine Farbe, sieht sie sofort in der Zeichnung und legt sie in den Warenkorb. Fliederfarbene Seite mit großen gezeichneten Figuren. Vorschau, Bestellen geht noch nicht.">
 <meta name="description" content="Lustige Halter für Handy, Kopfhörer und Controller aus dem 3D-Drucker.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -90,7 +90,7 @@ dialog::backdrop{background:#1d0f2bb0}
 <body>
 <div class="note"><div class="in">Vorschau: Bestellen geht noch nicht. Bilder sind Zeichnungen, Preise sind Beispiele.</div></div>
 <div class="top" id="start"><div class="in">
-<header><a class="logo" href="#start">Ohnebohr</a>
+<header><a class="logo" href="#start">EinfachGehalten</a>
 <nav aria-label="Hauptmenü"><a href="#halter">Halter</a><a href="#druck">So geht’s</a><a href="#fragen">Fragen</a></nav>
 <button id="cartbtn">Warenkorb (<span id="count">0</span>)</button></header>
 <div class="hero"><div><h1>Dein Handy braucht einen Dackel</h1>
@@ -116,7 +116,7 @@ dialog::backdrop{background:#1d0f2bb0}
 <div><dt>Darf der Halter in die Sonne?</dt><dd>Besser nicht. Gedruckter Kunststoff kann sich bei Hitze verformen, zum Beispiel im Auto.</dd></div>
 </dl></div></section>
 </main>
-<footer><div class="in"><div><span class="logo">Ohnebohr</span><p>Halter mit Charakter, aus dem 3D-Drucker.</p></div>
+<footer><div class="in"><div><span class="logo">EinfachGehalten</span><p>Einfach gehalten. Nur nicht langweilig.</p></div>
 <div id="impressum"><h3>Impressum</h3><p>Wird vor dem Verkaufsstart ergänzt.</p></div>
 <div id="datenschutz"><h3>Datenschutz und Widerruf</h3><p>Wird vor dem Verkaufsstart ergänzt.</p></div></div></footer>
 <dialog id="cart" aria-labelledby="ct"><div class="dh"><h2 id="ct">Warenkorb</h2><button id="close">Schließen</button></div><div id="list"></div></dialog>
@@ -182,7 +182,7 @@ const euro=n=>n.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
 const finde=id=>produkte.find(p=>p.id===id);
 const wahl=Object.fromEntries(produkte.map(p=>[p.id,p.farbe]));
 let korb=[];
-try{korb=(JSON.parse(localStorage.getItem('ohnebohr-korb'))||[]).filter(k=>finde(k.id)&&farben[k.farbe]&&k.n>0)}catch{}
+try{korb=(JSON.parse(localStorage.getItem('einfachgehalten-korb')||localStorage.getItem('ohnebohr-korb'))||[]).filter(k=>finde(k.id)&&farben[k.farbe]&&k.n>0)}catch{}
 
 $('#heroart').innerHTML=svg(finde('dackel'));
 $('.grid').innerHTML=produkte.map(p=>`<article data-art="${p.art}" data-c="${p.id}" class="${p.id==='dackel'?'wide':''}"><div class="art" style="background:${p.grund}">${svg(p)}</div><div class="name"><h3>${p.name}</h3><b>${euro(p.preis)}</b></div><p>${p.text}</p><div class="sw" data-p="${p.id}" role="group" aria-label="Farbe für ${p.name}"></div><button class="add" data-add="${p.id}">In den Warenkorb</button></article>`).join('');
@@ -196,7 +196,7 @@ $('.tabs').innerHTML=arten.map((a,i)=>`<button data-tab="${a}" aria-pressed="${!
 const zeige=()=>{
  $('#count').textContent=korb.reduce((s,k)=>s+k.n,0);
  $('#list').innerHTML=korb.length?korb.map((k,i)=>{const p=finde(k.id);return `<div class="row"><div class="mini" style="background:${p.grund};--c:${farben[k.farbe]}">${svg(p)}</div><div><b>${p.name}</b><small>${k.farbe}, ${euro(p.preis)}</small></div><div class="qty"><button data-i="${i}" data-d="-1" aria-label="${p.name} weniger">−</button><span>${k.n}</span><button data-i="${i}" data-d="1" aria-label="${p.name} mehr">+</button></div></div>`}).join('')+`<div class="sum"><span>Summe</span><span>${euro(korb.reduce((s,k)=>s+k.n*finde(k.id).preis,0))}</span></div><div class="info">Bestellen geht noch nicht. Deine Auswahl bleibt in diesem Browser gespeichert.</div>`:'<p>Noch leer. Such dir einen Halter aus.</p>';
- try{localStorage.setItem('ohnebohr-korb',JSON.stringify(korb))}catch{}
+ try{localStorage.setItem('einfachgehalten-korb',JSON.stringify(korb))}catch{}
 };
 zeige();
 const dlg=$('#cart');
