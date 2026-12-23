@@ -1,4 +1,8 @@
-# Ohnebohr – Startprodukte
+# EinfachGehalten – Startprodukte
+
+> **Stand 22. Dezember 2026:** Der Shop heißt jetzt EinfachGehalten (vorher Ohnebohr) und verkauft lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung. Die Produkte unten sind überholt.
+
+> **Überholt (3. Dezember 2026):** EinfachGehalten druckt alle Produkte selbst, Dropshipping ist vorerst verworfen. Das aktuelle Sortiment steht in `docs/sortiment-3d-druck.md`. Dieses Dokument bleibt als Begründung der Entscheidung erhalten.
 
 Stand: 3. Dezember 2026 · Grundlage: `docs/nische.md` (Woche 1 des Test-Plans) und `.agents/product-marketing.md`
 
@@ -54,7 +58,7 @@ Sets sind der Kern deiner Positionierung („Wir verkaufen die aufgeräumte Küc
 **Psychologie dahinter (Skill `marketing-psychology`):**
 - **Paradox of Choice:** nur 5 Produkte und 2 Sets. Das „Unterschrank“-Set wird als „beliebtester Start“ hervorgehoben, also eine klare Empfehlung.
 - **Anker (Anchoring):** Auf der Set-Seite steht zuerst die Summe der Einzelpreise, dann der Set-Preis. Das ist zulässig, solange du die Einzelprodukte wirklich zu diesen Preisen im Shop anbietest. **Keine durchgestrichenen „Statt“-Preise**, die nie gegolten haben. Das ist nach der Preisangabenverordnung abmahngefährdet.
-- **Charm Pricing:** Preise auf ,99. Ohnebohr ist ein Shop, bei dem Kunden auf den Preis achten, kein Luxusshop.
+- **Charm Pricing:** Preise auf ,99. EinfachGehalten ist ein Shop, bei dem Kunden auf den Preis achten, kein Luxusshop.
 - **Rule of 100:** Rabatte unter 100 € in Prozent ausdrücken („Set spart 11 %“), nicht in Euro („spart 6,98 €“).
 
 ---

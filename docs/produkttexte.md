@@ -1,10 +1,14 @@
-# Ohnebohr: Produktseiten-Texte
+# EinfachGehalten: Produktseiten-Texte
+
+> **Stand 22. Dezember 2026:** Der Shop heißt jetzt EinfachGehalten (vorher Ohnebohr) und verkauft lustige Halter für Handy, Kopfhörer und Controller statt Küchen-Ordnung. Die Texte unten beschreiben noch Küchenprodukte und werden nicht mehr gebraucht.
+
+> **Überholt (3. Dezember 2026):** Die Texte gehören zu den früheren Dropshipping-Produkten P1–P5. Für das gedruckte Sortiment (`docs/sortiment-3d-druck.md`) entstehen neue Texte. Wiederverwendbar sind die Bausteine für alle Seiten, die Begründungen und die Tabelle „Nicht geschrieben, und was es dafür braucht“.
 
 Stand: 3. Dezember 2026 · Grundlage: Skill `copywriting`, `.agents/product-marketing.md`, `docs/startprodukte.md`
 
 **Ausgangslage (Diagnose nach `copywriting`):** Situation A, leeres Blatt. Es gibt noch keine Texte, keine Kundenstimmen und keine geprüften Produktdaten. Der Blickwinkel kommt aus dem Marketing-Dokument. **Fakten werden nicht erfunden.**
 
-**So liest du die Platzhalter:** `[NEED: …]` markiert Angaben, die du nach der Testbestellung oder vom Lieferanten eintragen musst (Maße, Belastbarkeit, Material, Lieferzeit). Ohne diese Angaben geht keine Seite online. Gerade die Maße sind bei Ohnebohr das wichtigste Verkaufsargument.
+**So liest du die Platzhalter:** `[NEED: …]` markiert Angaben, die du nach der Testbestellung oder vom Lieferanten eintragen musst (Maße, Belastbarkeit, Material, Lieferzeit). Ohne diese Angaben geht keine Seite online. Gerade die Maße sind bei EinfachGehalten das wichtigste Verkaufsargument.
 
 **Preise:** aus `docs/startprodukte.md`, noch mit geschätzten Einkaufspreisen. Bei Bedarf anpassen.
 
@@ -58,7 +62,7 @@ In den meisten Küchenschränken stapelt sich alles auf dem Boden, und zwischen 
 - *Rutscht der Korb nach vorn, wenn ich etwas herausnehme?* [NEED: nach eigenem Test beantworten]
 
 **SEO**
-- Seitentitel: Einhängekorb Küchenschrank 2er-Set ohne Bohren | Ohnebohr
+- Seitentitel: Einhängekorb Küchenschrank 2er-Set ohne Bohren | EinfachGehalten
 - Meta-Beschreibung: Mehr Stauraum im Küchenschrank: Der Einhängekorb wird auf den Regalboden geschoben und nutzt den leeren Platz darunter. Ohne Bohren, ideal für Mietwohnungen.
 
 ---
@@ -95,7 +99,7 @@ Unter vielen Spülen verlaufen Rohre und der Siphon. Miss deshalb vorher Breite,
 - *Verträgt das Material Feuchtigkeit?* [NEED: Angabe des Lieferanten]
 
 **SEO**
-- Seitentitel: Unterspülen Organizer ausziehbar, 2 Etagen | Ohnebohr
+- Seitentitel: Unterspülen Organizer ausziehbar, 2 Etagen | EinfachGehalten
 - Meta-Beschreibung: Ordnung unter der Spüle: Organizer mit 2 ausziehbaren Etagen, steht frei im Unterschrank. Mit Messanleitung, damit er neben den Siphon passt.
 
 ---
@@ -130,7 +134,7 @@ Bambus ist ein Naturmaterial. Farbe und Maserung unterscheiden sich deshalb von 
 - *Wie hoch darf die Schublade mindestens sein?* Der Einsatz ist [NEED: cm] hoch. Plus etwas Luft für das Besteck.
 
 **SEO**
-- Seitentitel: Besteckeinsatz Bambus ausziehbar für Schubladen | Ohnebohr
+- Seitentitel: Besteckeinsatz Bambus ausziehbar für Schubladen | EinfachGehalten
 - Meta-Beschreibung: Ausziehbarer Besteckeinsatz aus Bambus, passt sich der Breite deiner Schublade an. Mit Seitenfächern für Kochlöffel und Kleinkram.
 
 ---
@@ -163,7 +167,7 @@ Im Schrank stehen Gewürze in Reihen hintereinander, und um an das Paprikapulver
 - *Wie tief muss die Schublade sein?* Mindestens [NEED: cm].
 
 **SEO**
-- Seitentitel: Gewürzeinsatz für Schubladen, Gewürze ordnen | Ohnebohr
+- Seitentitel: Gewürzeinsatz für Schubladen, Gewürze ordnen | EinfachGehalten
 - Meta-Beschreibung: Gewürze ordnen in der Schublade: Der Einsatz legt deine Gläser schräg, damit du jedes Etikett auf einen Blick siehst. Ohne Bohren und ohne Montage.
 
 ---
@@ -195,7 +199,7 @@ Was hinten im Schrank steht, vergisst man. Dann läuft es ab oder wird doppelt g
 - *Wie viel Gewicht trägt er?* [NEED: kg laut Lieferant]
 
 **SEO**
-- Seitentitel: Drehteller Küchenschrank 2er-Set transparent | Ohnebohr
+- Seitentitel: Drehteller Küchenschrank 2er-Set transparent | EinfachGehalten
 - Meta-Beschreibung: Drehteller für Küchenschrank und Kühlschrank: Einmal drehen, und die hintere Reihe ist vorne. 2er-Set in zwei Größen.
 
 ---
@@ -234,7 +238,7 @@ Wie das bei uns aussah, siehst du im Video oben. Vorher sah es dort aus wie bei 
 **Passt das bei dir?** Miss vor allem den Unterschrank für den Organizer. Maße und Messanleitung findest du hier: [Link zu P2]
 
 **SEO**
-- Seitentitel: Unterschrank Organizer Set für die Spüle, ohne Bohren | Ohnebohr
+- Seitentitel: Unterschrank Organizer Set für die Spüle, ohne Bohren | EinfachGehalten
 - Meta-Beschreibung: Ordnung unter der Spüle im Set: ausziehbarer Organizer, 2 Drehteller und 2 Einhängekörbe. Für kleine Mietküchen, ohne Bohren. 11 % günstiger als einzeln.
 
 ---
@@ -266,7 +270,7 @@ Die Besteckschublade und der Gewürzschrank sind in kleinen Küchen meist die vo
 **Passt das bei dir?** Für beide Einsätze brauchst du die Innenmaße deiner Schubladen: [Links zu P3 und P4]
 
 **SEO**
-- Seitentitel: Schubladen Organizer Set: Besteck und Gewürze | Ohnebohr
+- Seitentitel: Schubladen Organizer Set: Besteck und Gewürze | EinfachGehalten
 - Meta-Beschreibung: Besteckeinsatz aus Bambus und Gewürzeinsatz im Set: Ordnung in zwei Schubladen, ohne Bohren. 11 % günstiger als einzeln.
 
 ---
@@ -277,7 +281,7 @@ Die Besteckschublade und der Gewürzschrank sind in kleinen Küchen meist die vo
 - **„Ohne Bohren“ steht nur einmal pro Seite im Vordergrund.** Es ist das Kernversprechen, wirkt aber abgegriffen, wenn es in jedem Satz vorkommt. In den Vorteilen beschreiben wir, was stattdessen passiert („steht frei“, „wird aufgeschoben“).
 - **Die Maße stehen weit oben, und jede Seite hat den Block „Passt das bei dir?“.** Laut Marketing-Dokument ist „Passt das?“ die größte Sorge. Wenn Kunden die Maße schnell finden, kommt seltener Ware zurück.
 - **Keine Behauptungen ohne Beleg.** Begriffe wie „robust“, „hochwertig“, „Bestseller“ oder „hält ewig“ fehlen bewusst. Konkrete Werte wie Belastbarkeit, Aufbauzeit und Material kommen aus deiner Testbestellung und vom Lieferanten.
-- **Die Set-Seiten erzählen die Geschichte aus dem eigenen Unterschrank.** Das passt zum Video V7 und ist wahr, sobald du es gedreht hast. Echte Erfahrung lässt sich bei Ohnebohr kaum von einem Amazon-Händler kopieren.
+- **Die Set-Seiten erzählen die Geschichte aus dem eigenen Unterschrank.** Das passt zum Video V7 und ist wahr, sobald du es gedreht hast. Echte Erfahrung lässt sich bei EinfachGehalten kaum von einem Amazon-Händler kopieren.
 
 ### Nicht geschrieben, und was es dafür braucht
 

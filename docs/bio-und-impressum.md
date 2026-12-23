@@ -1,59 +1,57 @@
-# Ohnebohr: Bio-Texte und Impressum
+# EinfachGehalten: Bio-Texte und Impressum
 
-Stand: 3. Dezember 2026 · Grundlage: `.agents/product-marketing.md`, `docs/content-plan.md`
+Stand: 22. Dezember 2026 (neuer Name und neue Produkte, vorher Ohnebohr) · Grundlage: `.agents/product-marketing.md`
+
+Als Hersteller musst du Name und Anschrift auch auf Produkt oder Verpackung angeben (siehe `docs/sortiment-3d-druck.md`, Abschnitt 5).
 
 ---
 
 ## 1. Bio-Texte
 
-Zeichengrenzen der Plattformen (Stand meines Wissens, Plattformen ändern das gelegentlich): TikTok-Bio 80 Zeichen, Instagram-Bio 150, Pinterest-Name 30, Pinterest-Beschreibung 500.
+Zeichengrenzen der Plattformen (Stand meines Wissens, Plattformen ändern das gelegentlich): TikTok-Bio 80 Zeichen, Instagram-Bio 150, Pinterest-Name 30, Pinterest-Beschreibung 500. Ob `einfachgehalten` als Benutzername frei ist, muss noch geprüft werden.
 
 ### TikTok
 
 | Feld | Text | Zeichen |
 |---|---|---|
-| Benutzername | `@ohnebohr` | |
-| Name | Ohnebohr \| Küche ohne Bohren | 28 |
-| Bio | Ordnung für kleine Küchen, ganz ohne Bohren. Vorher/nachher aus der Mietküche. | 78 |
-| Link | Impressum-Seite, später der Shop (siehe Abschnitt 3) | |
+| Benutzername | `@einfachgehalten` | |
+| Name | EinfachGehalten \| Coole Halter | 30 |
+| Bio | Coole Halter für Handy, Kopfhörer und Controller. Frisch aus dem 3D-Drucker. | 76 |
+| Link | Impressum-Seite, später der Etsy-Shop | |
 
 ### Instagram (Business-Konto)
 
 | Feld | Text | Zeichen |
 |---|---|---|
-| Benutzername | `@ohnebohr` | |
-| Name | Ohnebohr \| Küche ohne Bohren | 28 |
-| Kategorie | Haushaltswaren *(oder „Wohnen & Einrichtung“, je nach Auswahl)* | |
+| Benutzername | `@einfachgehalten` | |
+| Name | EinfachGehalten \| Coole Halter | 30 |
+| Kategorie | Produkt/Dienstleistung *(oder was am besten passt)* | |
 
-**Bio vor dem Shop-Start** (133 Zeichen):
+**Bio vor dem Shop-Start** (120 Zeichen):
 ```
-Ordnung für kleine Mietküchen, ganz ohne Bohren.
-Vorher-nachher, Mess-Tipps und ehrliche Produkttests.
+Coole Halter für Handy, Kopfhörer und Controller.
+Einfach gehalten. Nur nicht langweilig.
 Shop startet bald. Impressum ↓
 ```
 
-**Bio, sobald der Shop online ist** (134 Zeichen):
+**Bio, sobald der Shop online ist** (118 Zeichen):
 ```
-Ordnung für kleine Mietküchen, ganz ohne Bohren.
-Vorher-nachher, Mess-Tipps und ehrliche Produkttests.
-Zu den Sets und zum Impressum ↓
+Coole Halter für Handy, Kopfhörer und Controller.
+Einfach gehalten. Nur nicht langweilig.
+Zum Shop und zum Impressum ↓
 ```
-
-> Warum „Küche ohne Bohren“ im Namen? Instagram und TikTok durchsuchen auch das Namensfeld. Wer „Küche ohne Bohren“ sucht, findet dich so leichter als nur über „Ohnebohr“.
 
 ### Pinterest (Business-Konto)
 
 | Feld | Text | Zeichen |
 |---|---|---|
-| Name | Ohnebohr \| Küche ohne Bohren | 28 |
-| Benutzername | `ohnebohr` | |
+| Name | EinfachGehalten \| Coole Halter | 30 |
+| Benutzername | `einfachgehalten` | |
 
-**Profilbeschreibung** (322 Zeichen, voller Suchbegriffe, weil Pinterest wie eine Suchmaschine funktioniert):
+**Profilbeschreibung** (299 Zeichen):
 ```
-Ordnung für kleine Mietküchen, ganz ohne Bohren. Hier findest du Ideen, wie du deine kleine Küche organisierst: mehr Stauraum im Unterschrank und unter der Spüle, Gewürze ordnen in der Schublade, Schubladen-Organizer und Vorher-nachher-Bilder aus einer echten Mietküche. Alles, was du hier siehst, kommt ohne Bohrloch aus.
+Coole Halter aus dem 3D-Drucker: Handyhalter als Dackel, Schleife oder Fliege, dazu Kopfhörerhalter und Controller-Halter für Schreibtisch und Gaming-Ecke. Hier findest du Ideen für deinen Schreibtisch, Geschenke für Dackel-Fans und Gamer und Einblicke, wie die Halter Schicht für Schicht entstehen.
 ```
-
-**Später:** Sobald der Shop eine eigene Domain hat, die Website bei Pinterest „beanspruchen“ (Einstellungen → Beanspruchen). Dann erscheinen dein Logo und Name auf allen Pins, die auf deinen Shop verlinken.
 
 ---
 
@@ -70,14 +68,14 @@ Impressum
 
 Angaben gemäß § 5 DDG
 
-Ohnebohr
+EinfachGehalten
 Inhaber: [Vorname Nachname]
 [Straße Hausnummer]
 [PLZ Ort]
 Deutschland
 
 Kontakt
-E-Mail: [kontakt@ohnebohr.de]
+E-Mail: [kontakt@einfachgehalten.de]
 Telefon: [Telefonnummer]
 
 Umsatzsteuer
@@ -92,14 +90,14 @@ Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 Verbraucherstreitbeilegung
 Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
-Dieses Impressum gilt auch für unsere Profile auf TikTok, Instagram und Pinterest (@ohnebohr).
+Dieses Impressum gilt auch für unsere Profile auf TikTok, Instagram und Pinterest (@einfachgehalten).
 ```
 
 ### Erklärung der einzelnen Punkte
 
 | Angabe | Pflicht? | Hinweis |
 |---|---|---|
-| **Vollständiger Name** | Ja | Als Einzelunternehmer musst du mit Vor- und Nachnamen auftreten. „Ohnebohr“ allein reicht nicht, deshalb „Ohnebohr, Inhaber: …“. |
+| **Vollständiger Name** | Ja | Als Einzelunternehmer musst du mit Vor- und Nachnamen auftreten. „EinfachGehalten“ allein reicht nicht, deshalb „EinfachGehalten, Inhaber: …“. |
 | **Anschrift** | Ja | Muss **ladungsfähig** sein, also eine Adresse, an der du Post und Schreiben vom Gericht wirklich bekommst. Ein Postfach reicht nicht. |
 | **E-Mail** | Ja | Am besten eine eigene Adresse für den Shop |
 | **Zweiter schneller Kontaktweg** | Ja, praktisch | Meist die Telefonnummer. Eine Mobilnummer genügt. |
@@ -122,7 +120,7 @@ Das Impressum ist öffentlich. Wenn du deine Wohnadresse nicht zeigen willst, gi
 Die Regel: Das Impressum muss **leicht erkennbar** und **mit höchstens zwei Klicks** erreichbar sein, und der Link muss eindeutig heißen, z. B. „Impressum“.
 
 1. **Impressum-Seite online stellen**
-   - Mit Shop: als eigene Seite im Shop, z. B. `ohnebohr.de/impressum`. Achtung: Ein mit Passwort geschützter Shop (vor dem Start) versteckt auch diese Seite.
+   - Mit Shop: als eigene Seite im Shop, z. B. `einfachgehalten.de/impressum`. Achtung: Ein mit Passwort geschützter Shop (vor dem Start) versteckt auch diese Seite.
    - Vor dem Shop: eine einfache kostenlose Seite, z. B. mit einem Baukasten wie Carrd oder einer Link-Seite (Linktree o. Ä.) mit dem Punkt „Impressum“.
 2. **In jedes Profil verlinken**
    - Instagram: Link im Profil, in der Bio steht „Impressum ↓“
